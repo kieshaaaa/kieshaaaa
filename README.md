@@ -20,6 +20,7 @@ Computer Engineering undergrad at **Thapar Institute of Engineering and Technolo
 | [**TIET LostLink**](https://github.com/kieshaaaa/Software-Eng-project) | Campus lost-and-found platform with weighted match suggestions, private ownership claims and one-time handover codes | React, Vite, Express, Supabase (PostgreSQL) |
 | [**CyberShield-AI**](https://github.com/kieshaaaa/Cybershield--AI) | ML intrusion detection on CICIDS2017, comparing Random Forest and Logistic Regression | Python, scikit-learn, pandas |
 | [**Aircraft Engine RUL**](https://github.com/kieshaaaa/aircraft-enginer-rul-prediction) | Remaining-useful-life prediction on NASA C-MAPSS with classical models, LSTM/GRU/1D CNN and SHAP | Python, XGBoost, TensorFlow, SHAP |
+| [**FitTrack**](https://github.com/kieshaaaa/fittrack) | Desktop strength-training log with reusable workout templates, session history and progress charts | Java, JavaFX, SQLite, Maven |
 
 ##  Tech Stack
 
